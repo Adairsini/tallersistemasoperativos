@@ -699,3 +699,7 @@ https://asciinema.org/a/t5DVumXc4RuxW6Sh
 
 ---
 
+# GRAVACION DE TAREA 980
+
+https://asciinema.org/a/6JL6IeSGRAFs6ZdZ
+
